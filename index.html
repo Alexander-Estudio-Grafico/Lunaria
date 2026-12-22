@@ -37,6 +37,41 @@ label{font-weight:700;font-size:14px}.two{display:grid;grid-template-columns:1fr
 .bar-row{margin:18px 0}.bar-label{display:flex;justify-content:space-between;font-weight:800;margin-bottom:6px}
 .bar-track{background:#f3f4f6;border-radius:999px;height:34px;overflow:hidden}
 .bar-fill{height:100%;border-radius:999px;transition:width .4s}
+
+/* Responsivo movil */
+html{-webkit-text-size-adjust:100%}
+img{max-width:100%}
+@media(max-width:900px){
+ header{padding:12px 14px;position:sticky;top:0;z-index:50}
+ header h1{font-size:20px}
+ nav{width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+ nav::-webkit-scrollbar{display:none}
+ nav button{flex:0 0 auto;padding:10px 14px;font-size:14px;min-height:44px}
+ main{padding:10px}
+ .pos{gap:12px}
+}
+@media(max-width:600px){
+ .grid{grid-template-columns:repeat(2,1fr);gap:10px}
+ .card{padding:12px;border-radius:14px;min-height:118px}
+ .emoji{font-size:28px}.card b{font-size:15px}.price{font-size:20px}
+ .panel{padding:14px;border-radius:14px}
+ .stats{grid-template-columns:repeat(2,1fr);gap:10px}
+ .stat{padding:12px}.stat b{font-size:21px}
+ .row{flex-wrap:wrap}
+ .row>span:first-child{flex:1 1 55%;min-width:0;overflow-wrap:anywhere}
+ button{min-height:42px}
+ .bills button{flex:1 1 18%}
+ input,select{font-size:16px;padding:12px 10px}
+ .total{font-size:30px}
+ .primary{padding:16px;font-size:18px;position:sticky;bottom:10px;box-shadow:0 6px 18px #0003}
+ table{font-size:13px}th,td{padding:7px 5px}
+ .bar-label{font-size:14px}
+ h2{font-size:19px}
+}
+@media(max-width:380px){
+ .grid{grid-template-columns:repeat(2,1fr);gap:8px}
+ header h1{font-size:18px}
+}
 </style></head><body>
 <header><h1>🍬 Dulcería Lunaria <span style="font-size:15px;font-weight:600;opacity:.85">- Detalles que duran</span></h1>
 <nav><button id="tab-cobrar" class="active" onclick="show('cobrar')">Cobrar</button>
